@@ -1,7 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:lottie/lottie.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:tradingapp/app/routes/app_routes.dart';
+import 'package:tradingapp/helper_function_widgets/color_codes.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -39,7 +40,9 @@ class _SplashScreenState extends State<SplashScreen> {
             repeat: false,
           ),
         ),
-        const LinearProgressIndicator(),
+        LinearProgressIndicator(
+         color: ColorCodes.cyanColor,
+        ),
       ],
     );
   }
